@@ -1,6 +1,6 @@
 # Image Pipeline
 
-This project is an image-processing benchmark pipeline that compares multiple Python backends and an Apple Silicon NEON-accelerated C++ backend.
+This project is an image-processing benchmark pipeline that compares multiple Python backends and NEON-accelerated C++ backend.
 
 ## Project structure
 
